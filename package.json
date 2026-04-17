@@ -1,0 +1,20 @@
+{
+  "name": "l02_numeros_carnet_alumnos_sin_guiones",
+  "version": "1.0.0",
+  "description": "Web API Node.js + MySQL para blogDB",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js",
+    "db:init": "echo \"Ejecuta db/schema.sql en MySQL para crear blogDB\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mysql2": "^3.22.1"
+  }
+}
